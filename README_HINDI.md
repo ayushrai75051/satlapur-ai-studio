@@ -1,25 +1,25 @@
-# SATLAPUR AI STUDIO 2K26
+# SATLAPUR AI STUDIO 2K26 — Working Starter v1.1
 
-यह Android starter project है। इसमें हिंदी voice-to-text, फोटो/वीडियो picker और editing mode UI है।
+## इस APK में सच में काम करता है
+- फोन से फोटो चुनना
+- ब्लैक एंड व्हाइट फिल्टर
+- वार्म कलर फिल्टर
+- ब्राइटनेस बढ़ाना/घटाना
+- ओरिजिनल फोटो वापस लाना
+- हिंदी Voice Recognition से इन कमांड को चलाना: ब्लैक एंड व्हाइट, वार्म, ब्राइट, सेव, ओरिजिनल
+- चुनी हुई फोटो पर टेक्स्ट लगाकर साधारण पोस्टर बनाना
+- JPEG को Gallery के Pictures/SatlapurAIStudio फोल्डर में सेव करना
 
-## अभी क्या काम करता है
-- हिंदी में बोलकर निर्देश लिखना (फोन की speech recognition सेवा के जरिए)
-- फोटो/वीडियो चुनना
-- Reel, Photo, Poster, Banner, Story और Video mode चुनना
-- एडिटिंग रिक्वेस्ट का preview
+## अभी शामिल नहीं है
+वीडियो कटिंग/ट्रांजिशन/म्यूजिक मिक्सिंग और क्लाउड AI जनरेशन अभी इस बिल्ड में नहीं हैं। इन्हें अलग चरण में जोड़ना होगा। Voice recognition फोन की उपलब्ध speech service पर निर्भर है और कुछ फोन में इंटरनेट लग सकता है।
 
-## अभी क्या जोड़ना बाकी है
-यह पहला starter APK असली AI वीडियो/फोटो render नहीं करता। उसके लिए सुरक्षित backend/API चाहिए। API key को APK में सीधे न रखें। अगली iteration में backend endpoint, upload, render job और download flow जोड़ें।
+## मोबाइल से APK
+1. ZIP डाउनलोड करके Extract करें।
+2. GitHub पर नया repository बनाएं।
+3. Extract की गई सभी फाइलें repository में upload करें।
+4. Actions टैब में Android APK Build workflow चलाएं।
+5. सफल build के बाद Artifacts से `Satlapur-AI-Studio-debug-apk` ZIP डाउनलोड करें।
+6. ZIP के अंदर `app-debug.apk` इंस्टॉल करें।
 
-## मोबाइल से APK बनाने का तरीका
-1. मोबाइल ब्राउज़र में GitHub खोलें और नया repository बनाएं।
-2. इस ZIP की सभी फाइलें repository में upload करें (ZIP को पहले extract करें)।
-3. GitHub repository में Actions टैब खोलें।
-4. नीचे दिया गया workflow `.github/workflows/android.yml` में रखें।
-5. Actions में Android APK Build चलाएं।
-6. Build पूरा होने पर Artifacts में `Satlapur-AI-Studio-debug-apk` डाउनलोड करें।
-7. ZIP खोलकर `app-debug.apk` इंस्टॉल करें। फोन में “Install unknown apps” की अनुमति देनी पड़ सकती है।
-
-## सुरक्षा
-- इस starter में कोई API key शामिल नहीं है।
-- AI सेवा जोड़ते समय API key server पर रखें, Android app में नहीं।
+## Build note
+GitHub Actions workflow में Gradle 8.9 और JDK 17 का उपयोग है। APK debug-signed होगा, परीक्षण के लिए इंस्टॉल किया जा सकता है।
